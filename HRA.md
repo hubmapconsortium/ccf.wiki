@@ -5,7 +5,7 @@
 - [Prototype Preview](https://www.figma.com/proto/TtpcTcJNLCxAQiNb2wOA2s/CCF-Portal?page-id=3%3A4&node-id=224%3A3256&scaling=min-zoom&starting-point-node-id=224%3A3256&hide-ui=1)
 
 ## Flow
-- [Landing Page](Landing Page)
+- [Landing Page](https://github.com/hubmapconsortium/ccf/wiki/Landing-Page)
 - [Global Navigation](Global Navigation)
 - [Page Styles](Page Styles)
 
