@@ -9,11 +9,8 @@
 - [Global Navigation](https://github.com/hubmapconsortium/ccf/wiki/Global-Navigation)
 - [Page Styles](Page Styles)
 
-## UX/UI Notes
-- [Font Style Guide](Font Style Guide)
-
-
 ## Resources
+- [Font Style Guide](https://github.com/hubmapconsortium/ccf/wiki/Font-Styles-Guide)
 - [CCF Portal Redesign Google Drive File](https://drive.google.com/drive/folders/1SVVvLD1MubFs7hzQMnC9kwBxkg-wa2eT)
 - [HRA Content Tracker](https://docs.google.com/document/d/1uyLKXp_HyJzpCdX3nQJfHyOxXt0YPefWfzkvgTmbAZE/edit)
 - [HRA Landing Page Carousel Content](https://docs.google.com/document/d/1z4rD8EwsIFO84Y7mxGSZLcrOJXtLvyKXa4AMhQkpBAc/edit)
