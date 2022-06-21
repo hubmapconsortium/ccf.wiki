@@ -7,7 +7,7 @@
 ## Flow
 - [Landing Page](https://github.com/hubmapconsortium/ccf/wiki/Landing-Page)
 - [Global Navigation](https://github.com/hubmapconsortium/ccf/wiki/Global-Navigation)
-- [Page Styles](Page Styles)
+- [Page Styles]
 
 ## Resources
 - [Font Style Guide](https://github.com/hubmapconsortium/ccf/wiki/Font-Styles-Guide)
