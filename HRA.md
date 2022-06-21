@@ -6,7 +6,7 @@
 
 ## Flow
 - [Landing Page](https://github.com/hubmapconsortium/ccf/wiki/Landing-Page)
-- [Global Navigation](Global Navigation)
+- [Global Navigation](https://github.com/hubmapconsortium/ccf/wiki/Global-Navigation)
 - [Page Styles](Page Styles)
 
 ## UX/UI Notes
