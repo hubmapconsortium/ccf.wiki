@@ -1,6 +1,6 @@
 # Font Style Guide
 
-### - Download 
+### - Download [Font Styles PDF](https://github.com/hubmapconsortium/ccf/files/8951203/Font.Styles.pdf)
 ### - Inspect Figma [Font Styles](https://www.figma.com/file/TtpcTcJNLCxAQiNb2wOA2s/CCF-Portal?node-id=558%3A12205)
 
 
